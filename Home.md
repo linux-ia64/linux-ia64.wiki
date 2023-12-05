@@ -11,3 +11,7 @@ The patchset contains revert patches for ia64 removal as well as fixes of both i
 # Development and testing
 
 Branch master-revert-ia64-removal is periodically rebased and boot tested on a HP Integrity rx2620 server before being pushed.
+
+# Try and contribute
+
+Latest version of T2 SDE supports Itanium: https://dl.t2sde.org/binary/2023/t2-23.12-ia64-minimal-desktop-gcc-glibc-itanium2.iso. If you want to build the kernel, you can even use its cross-toolchain to cross-compile it from your favorite fast machine.
