@@ -4,7 +4,7 @@ This is a project to maintain out-of-tree support for the Itanium architecture i
 
 # Organization
 
-The code consists of a patchset on top of the current torvalds.git master tree, intended to be merged back into master eventually. Branches are created for each -rc version tagged in master; these are for reference only and will not be updated with new fixes.
+The code consists of a patchset on top of the current torvalds.git master tree, intended to be merged back into master eventually. There is also a patchset for the current stable kernel in the corresponding branch. Branches created for -rc versions are for reference only and will not be updated with new fixes.
 
 The patchset contains revert patches for ia64 removal as well as fixes of both issues introduced before the removal and after the removal. In the future, it may also include new ia64-specific enhancements and features.
 
