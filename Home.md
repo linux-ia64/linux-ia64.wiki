@@ -10,7 +10,7 @@ The patchset contains revert patches for ia64 removal as well as fixes of both i
 
 # Development and testing
 
-Branch master-revert-ia64-removal is periodically rebased and boot tested on a HP Integrity rx2620 server before being pushed.
+Branch master-epic is periodically rebased and boot tested on a HP Integrity rx2620 server before being pushed.
 
 # Try and contribute
 
